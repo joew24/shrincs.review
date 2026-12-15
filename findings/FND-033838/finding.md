@@ -9,6 +9,7 @@ agent:
   model: "claude-opus-5-5"
   autonomy: "autopilot"
   operator_reviewed: false
+  guardrail_encountered: false
   protocol_version: "0.3.6"
 created: "2026-12-15"
 updated: "2026-12-15"
